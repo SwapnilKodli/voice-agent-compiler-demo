@@ -1,6 +1,6 @@
 # RevsBot: Voice-Agent Compiler — demonstration build
 
-**I designed and built this compiler, and its agents have handled 268,975 live calls.** A
+**Browser-based reconstruction of RevsBot**, the voice-agent compiler I designed during my Revspot internship. The original agents handled 268,975 live calls; this demonstration does not place calls or run a live model. A
 plain-language brief and a knowledge base go in. A deployable voice agent comes out: system prompt,
 metrics schema, qualification contract and QA report.
 
@@ -8,7 +8,7 @@ This repository is a reconstruction of its architecture, rebuilt from scratch on
 running entirely in the browser. The demo is a rebuild. The thinking is not.
 
 The language model writes words. Code builds every structure. And the compiler refuses any
-qualification rule it could not measure after the call. A production-ready agent used to take 42
+qualification rule it could not measure after the call. In the original project, a production-ready agent used to take 42
 iterations over 17 days; the same class now ships in 14 iterations in under 90 minutes, across 10
 agents for 7 clients.
 
@@ -114,6 +114,10 @@ outside the boundary group, and every control phrasing in every brief section is
   run in the page, and the two fonts are bundled with it.
 - **There is no model here.** The two model-authored segments come from a deterministic stand-in
   phraser, labelled as such on the page, so the same brief always compiles to the same artifacts.
+
+## Publication boundaries
+
+This demonstration uses invented briefs and transcripts and a deterministic model stand-in. It is not a release of the original employer system. Review ownership, employment agreements, historical commits and all employer-derived details before publishing the source.
 
 ## Deployment
 
